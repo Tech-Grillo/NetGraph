@@ -1,0 +1,15 @@
+{
+  "name": "NetGraph",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Desktop (noVNC)" }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y unzip libgtk-3-0 libgl1 libxtst6 && curl -L -o /tmp/fx.zip https://download2.gluonhq.com/openjfx/17.0.2/openjfx-17.0.2_linux-x64_bin-sdk.zip && unzip -q -o /tmp/fx.zip -d /tmp && mkdir -p .javafx && cp -r /tmp/javafx-sdk-17.0.2/lib .javafx/",
+  "customizations": {
+    "vscode": { "extensions": ["vscjava.vscode-java-pack"] }
+  }
+}
