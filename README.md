@@ -34,8 +34,7 @@ src/netgraph/
 
 Se você recebeu a distribuição em ZIP, extraia o conteúdo completo e execute o arquivo `.exe` incluído. Mantenha os arquivos e pastas auxiliares na estrutura extraída. Essa distribuição é destinada à execução sem precisar configurar manualmente o JDK e o JavaFX.
 
-O ZIP do executável é distribuído separadamente; este repositório contém o código-fonte.
-
+📦 **[Baixar o NetGraph para Windows](https://github.com/Tech-Grillo/NetGraph/releases/latest)**: extraia o ZIP e execute o `NetGraph.exe`. Não é preciso instalar Java.
 ## Preparar o ambiente de desenvolvimento (Windows + VS Code)
 
 ### 1. Instalar o JDK 17
